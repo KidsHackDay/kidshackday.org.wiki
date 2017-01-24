@@ -2,7 +2,7 @@
 
 This wiki is part of the process to organize your own Kids Hack Day. Check [what is Kids Hack Day](https://kidshackday.github.io/kidshackday.org/about) and [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize) if you need more information.
 
-Here's our suggestion [template](template) for your event's page.
+Here's our suggestion [template](Event-page-template) for your event's page.
 If you don't know how to use this wiki, fear not. We have a [how to use wikis](how-to-use-wikis) guide.
 
 ## Confirmed events
