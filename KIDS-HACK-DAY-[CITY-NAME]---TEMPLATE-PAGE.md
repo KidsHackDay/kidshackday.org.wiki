@@ -1,4 +1,9 @@
-_Before creating your page make sure you've watched this video: https://www.youtube.com/watch?v=16P-ULdzJko_
+_**TO CREAT YOUR OWN PAGE**_
+_* Simply duplicate this page and name it KIDS HACK DAY [NAME OF YOUR CITY]._
+_* Start adding content according to the template below._
+_* Also make sure you've watched this video before you start: https://www.youtube.com/watch?v=16P-ULdzJko__
+
+_Good luck!_
 
 **ADD EVENT DATE HERE**
 * Date
