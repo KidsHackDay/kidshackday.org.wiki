@@ -4,21 +4,26 @@ _Before creating your page make sure you've watched this video: https://www.yout
 * Date
 * Starting time
 
+
 **ADD INFO ABOUT THE MAIN ORGANIZER HERE**
 * Who is the main organizer of this event? Is it an individual or an organization? 
 * How do I reach the main organizer? Please add contact details.
+
 
 **ADD INFO ABOUT THE TEAM MEMBERS HERE**
 * Team roles
 * Contact details (email & web links)
 
+
 **ADD INFO ABOUT THE VENUE HERE**
 * Name of venue
 * Website links
 
+
 **ADD INFO ABOUT LOCAL SPONSORS HERE**
 
 Are you using any local sponsors to fund your event? Please list them here
+
 
 **ADD INFO ABOUT THE GENERAL EVENT SET-UP HERE**
 * Size of event (number of planned attendees)
@@ -26,6 +31,7 @@ Are you using any local sponsors to fund your event? Please list them here
 * Duration. How long do you plan the event to be.
 * Drop-in / free building or moderated workshops? Are you planning to have a big drop-in event or an event with moderated workshops? This normally affects what tools and materials are appropriate to use as well as the number of recommended facilitators per kid.
 * I want to attend the event. How do I sign up?
+
 
 **ADD A BIT OF INFO ABOUT THE EVENT PROGRAM**
 * Planned activities. What activities are you planning to prepare for the attendees of the event? 
