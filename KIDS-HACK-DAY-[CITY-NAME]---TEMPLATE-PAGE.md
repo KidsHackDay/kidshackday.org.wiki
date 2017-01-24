@@ -17,6 +17,7 @@ _Before creating your page make sure you've watched this video: https://www.yout
 * Website links
 
 **ADD INFO ABOUT LOCAL SPONSORS HERE**
+
 Are you using any local sponsors to fund your event? Please list them here
 
 **ADD INFO ABOUT THE GENERAL EVENT SET-UP HERE**
