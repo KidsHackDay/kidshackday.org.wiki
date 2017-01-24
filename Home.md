@@ -2,9 +2,16 @@
 
 This wiki is part of the process to organize your own Kids Hack Day. Check [what is Kids Hack Day](https://kidshackday.github.io/kidshackday.org/about) and [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize) if you need more information.
 
-## Upcoming events
+Here's our suggestion [template](template) for your event's page.
+If you don't know how to use this wiki, fear not. We have a [how to use wikis](how-to-use-wikis) guide.
 
-* [Stockholm 2017]
+## Confirmed events
+
+Nothing right now :(
+
+## Events being planned
+
+* [Stockholm 2017](Stockholm 2017)
 
 ## Past events
 
@@ -20,3 +27,7 @@ This wiki is part of the process to organize your own Kids Hack Day. Check [what
 * [Stockholm 2013](https://www.youtube.com/watch?v=5HS2aZylnq0)
 
 ## HELP!
+
+If you are like "help, I don't know what I'm doing", please take a deep breathe, watch a few videos from past Kids Hack Day events (it's better than watching cats videos on YouTube) and read our guide on [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize).
+
+If you are completely lost with this wiki thing, then read this other guide on [how to use wikis](how-to-use-wikis).
