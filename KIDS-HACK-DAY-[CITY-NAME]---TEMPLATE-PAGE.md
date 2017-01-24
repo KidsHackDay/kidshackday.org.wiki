@@ -26,7 +26,7 @@ Are you using any local sponsors to fund your event? Please list them here
 * Drop-in / free building or moderated workshops? Are you planning to have a big drop-in event or an event with moderated workshops? This normally affects what tools and materials are appropriate to use as well as the number of recommended facilitators per kid.
 * I want to attend the event. How do I sign up?
 
-**Add a bit of info about the event program**
-* Planned activities. What activities are you planning to do during the event? 
-* Tools and materials. What tools and materials are you planning to use? See: our page of in-kind sponsors!
+**ADD A BIT OF INFO ABOUT THE EVENT PROGRAM**
+* Planned activities. What activities are you planning to prepare for the attendees of the event? 
+* Tools and materials. What tools and materials are you planning to use for these activities? See: our page of in-kind sponsors for discounted prices!
 
