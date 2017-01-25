@@ -6,11 +6,14 @@ If you have questions about how to create or edit your wiki page, check our [Hel
 
 ## Confirmed events
 
-Nothing right now :(
+In process..
 
 ## Events being planned
 
 * [Stockholm 2017](Stockholm 2017)
+* [Dhaka 2017](Dhaka 2017)
+* [Singapore 2017](Singapore 2017)
+* [Hong Kong 2017](Hong Kong 2017)
 
 ## Past events
 
