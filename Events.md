@@ -21,6 +21,7 @@ In process..
 * [Valencia 2015](https://www.youtube.com/watch?v=ATRFOMBw7pI)
 * [San José 2015](https://www.youtube.com/watch?v=PbZXCMnwzpY)
 * [Cairo 2015](https://www.youtube.com/watch?v=vJaCMEl6uAw)
+* [Santo Domingo 2015](https://www.youtube.com/watch?v=KYhUsEd_ut4)
 * [Curitiba 2014](https://www.youtube.com/watch?v=qr9_bv28Qj8)
 * [Oslo 2014](https://www.youtube.com/watch?v=-7GPtR6gm1E)
 * [Amsterdam 2014](https://www.youtube.com/watch?v=ShnlZCAL_Vg)
