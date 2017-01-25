@@ -11,4 +11,4 @@ If you think you have enough information and followed the process of [how to org
 1. Save your event page!
 1. Copy your page's url, go to the [Events](Events) page and add your event page link to the section "Events being planned". (You will need to edit the [Events](Events) page).
 1. Save the [Events](Events) page!
-1. Send to your team!
+1. Send it to your team!
