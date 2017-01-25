@@ -4,18 +4,18 @@ Here you will find a list of past events, in planning and confirmed events.
 
 If you have questions about how to create or edit your wiki page, check our [Help](Help) page.
 
-## Confirmed events
+## Confirmed Events
 
 In process..
 
-## Events being planned
+## Events Being Planned
 
 * [Stockholm 2017](Stockholm 2017)
 * [Dhaka 2017](Dhaka 2017)
 * [Singapore 2017](Singapore 2017)
 * [Hong Kong 2017](Hong Kong 2017)
 
-## Past events
+## Documented Past Events
 
 * [Stockholm 2016](https://www.youtube.com/watch?v=NAYQZ68pAg0)
 * [Valencia 2015](https://www.youtube.com/watch?v=ATRFOMBw7pI)
