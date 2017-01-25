@@ -1,6 +1,6 @@
 # Help!
 
-If you are like "help, I don't know what I'm doing", please take a deep breathe, watch a few videos from past [Kids Hack Day events](Events) (it's better than watching cats videos on YouTube) and read our guide on [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize).
+If you are like "help, I don't know what I'm doing", please take a deep breath, watch a few videos from past [Kids Hack Day events](Events) (it's better than watching cats videos on YouTube) and read our guide on [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize).
 
 If you want to understand what is and how to use wikis, follow this link: [How to use wikis](how-to-use-wikis)
 
