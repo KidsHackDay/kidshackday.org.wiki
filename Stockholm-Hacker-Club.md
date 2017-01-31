@@ -2,16 +2,20 @@ Stockholm Hacker Club is a club run by a group of kids and parents at Stockholm 
 
 ## Club Members
 
-###Sara, 15
-**Describe this club with one word:**
-**Likes:**
-**Secret super power:**
+###Sara
+Age: 15
 
-**Sofia, 11**
+###Victor
+**Age:** 11
+**What's this club to me?**
+**I like**
+**My secret super power is**
+
+**Sofia, 12**
 
 **Wilma, 14**
 
-**Victor, 11**
+
 
 **Jonas, 10**
 
