@@ -31,4 +31,4 @@ In process..
 
 ## Clubs 
 Sometimes KHD events can be the spark for kids and parents meeting and creating on a more regular basis. This is for example the case with the KHD Stockholm community that since the last 2 years have had kids coming to Stockholm Makerspace every tuesday. 
-* [Stockholm Hacker Club (weekly meet-ups)](Stockholm Hacker Club)
+* [Stockholm Hacker Club](Stockholm Hacker Club)
