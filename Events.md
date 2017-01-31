@@ -29,5 +29,6 @@ In process..
 * [Sydney 2013](https://www.youtube.com/watch?v=rpzZ0Vjdh_o)
 * [Stockholm 2013](https://www.youtube.com/watch?v=5HS2aZylnq0)
 
-## Clubs (spinn-offs of KHD events that led to more regular activities)
+## Clubs 
+Sometimes KHD events can be the spark for kids and parents meeting and creating on a more regular basis. This is for example the case with the KHD Stockholm community that since the last 2 years have had kids coming to Stockholm Makerspace every tuesday. 
 * [Stockholm Hacker Club (weekly meet-ups)](Stockholm Hacker Club)
