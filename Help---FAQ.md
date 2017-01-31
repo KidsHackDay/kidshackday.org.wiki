@@ -4,8 +4,10 @@ If you are like "help, I don't know what I'm doing", please take a deep breath, 
 
 # FAQ (in perpetual beta mode)
 
-Q: I don't understand what a wiki is or how to use one, what do I do? 
-A: Follow this link: [How to use wikis](how-to-use-wikis)
+## Q: 
+I don't understand what a wiki is or how to use one, what do I do? 
+## A: 
+Follow this link: [How to use wikis](how-to-use-wikis)
 
 Q: I don't understand how to create my own event page, how does it work? 
 A: follow this link: [How to create your own event page](how-to-create-your-event-page)
