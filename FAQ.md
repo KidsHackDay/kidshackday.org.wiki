@@ -23,5 +23,23 @@ I would like to charge for my event because if I don't I'm afraid people won't s
 ## A: 
 Other organizers have solved this by charging a symbolic fee for the event ($5-$10) and then reimbursed this money for those who actually showed up at the event. If you want to do this it's important you let us know before hand by emailing [carl@kidshackday.com](mailto:carl@kidshackday.com)
 
+##Q: 
+I would like to charge for my event because I have limited resources and haven't found any sponsors. Is there any way around this?
+## A: 
+We had an organizer from Curitiba / Brazil who were in this situation. She solved this by simply not making her event an official Kids Hack Day event. You're free to use all resources you can find in this wiki and create your own brand if you feel you really have to charge a fee for attending your event. You just can't call it a Kids Hack Day event and will have to create your own brand. We will also not list your event on this site. 
 
 
+##Q: 
+I would like to organize more than one Kids Hack Day event in my city. Am I allowed to do that?
+## A: 
+The Kids Hack Day License Agreement allows you to organize one event at a time. When you have organized your event and uploaded documentation for it on the event page on this wiki you are then free to re-apply to do another event. 
+
+##Q: 
+How do I name my Kids Hack Day event? 
+## A: 
+All events must be named according to our branding guidelines, which states that you have to name your event Kids Hack Day [City name]. On social media you can also use the short version KHD[City name] Please watch our [How To Organize a Kids Hack Day Event](https://www.youtube.com/watch?v=16P-ULdzJko) video if you haven't done so already. 
+
+##Q:
+Can there be more than one license per city?
+## A:
+If you have the license to organize a Kids Hack Day event in, let's say London, and we are contacted by someone else who also wants to do a Kids Hack Day London event we will reserve the right to give out more than 1 license per city if the licensee holders are two different individuals / organizations. However, if there is any risk of 2 events competing for attendees or venues (being very closely in date and/or in location) we will always stay in close communication with the you, the first licensee holder, to make sure there are no such competing circumstances arising, before we chose to approve more than 1 license per city. 
