@@ -1,23 +1,24 @@
 Stockholm Hacker Club is a club run by a group of kids and parents at Stockholm Makerspace. Below is a short presentation of all the kids and what they like doing.
 
-## Regular attendees
+## Club Members
 
-**Sara**
+###Sara, 15
+**Describe this club with one word:**
+**Likes:**
+**Secret super power:**
 
-**Sofia**
+**Sofia, 11**
 
-**Jonas**
+**Wilma, 14**
 
-**Wilma**
+**Victor, 11**
 
-**Victor**
+**Jonas, 10**
 
-**Jonas**
-
-**Vilhelm**
+**Vilhelm, 11**
 
 **Anton**
 
-**Måns**
+**Måns, 13**
 
 **Douglas**
