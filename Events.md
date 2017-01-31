@@ -30,5 +30,5 @@ In process..
 * [Stockholm 2013](https://www.youtube.com/watch?v=5HS2aZylnq0)
 
 ## Clubs 
-Sometimes KHD events can be the spark for kids and parents meeting and creating on a more regular basis. This is for example the case with the KHD Stockholm community that formed after [the worlds first KHD Event](https://www.youtube.com/watch?v=5HS2aZylnq0) took place in 2013 and that during the last 2 years have had kids coming to Stockholm Makerspace every tuesday. 
-* [Stockholm Hacker Club](Stockholm Hacker Club)
+Sometimes KHD events can be the spark for kids and parents meeting and creating on a more regular basis. This is for example the case with the Stockholm Kids Hacker Club (listed below) that sprung out of the KHD Stockholm community after [the worlds first KHD Event](https://www.youtube.com/watch?v=5HS2aZylnq0) took place in 2013 and that during the last 2 years have had kids coming to Stockholm Makerspace every tuesday. 
+* [Stockholm Kids Hacker Club](Stockholm Kids Hacker Club)
