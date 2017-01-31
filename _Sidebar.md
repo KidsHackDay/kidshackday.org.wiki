@@ -2,3 +2,4 @@
 * [Events](Events)
 * [Archive](Archive)
 * [FAQ](FAQ)
+* [License Agreement](https://www.dropbox.com/s/e3auj0w07s595s7/KHD%20License%20Agreement.pdf?dl=0)
