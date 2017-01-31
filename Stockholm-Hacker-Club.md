@@ -1,9 +1,12 @@
 Stockholm Hacker Club is a club run by a group of kids and parents at Stockholm Makerspace. Below is a short presentation of all the kids and what they like doing.
 
+## What's Kids Hack Day in one word?
+
 ## Club Members
 
 ###Sara
 **Age:** 15
+
 **What's this club to me?** 
 
 **I like:** 
