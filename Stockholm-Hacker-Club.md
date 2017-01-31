@@ -7,6 +7,7 @@ Stockholm Hacker Club is a club run by a group of kids and parents at Stockholm 
 **What's this club to me?** 
 
 **I like:** maths & programming!
+
 **My secret super power is:** I can set fire to anything muahaha. 
 
 ###Victor
