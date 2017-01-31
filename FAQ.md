@@ -42,4 +42,6 @@ All events must be named according to our branding guidelines, which states that
 ##Q:
 Can there be more than one license per city?
 ## A:
-The answer is: It depends. If you have the license to organize a Kids Hack Day event in, let's say London, and we are contacted by someone else who also wants to do a Kids Hack Day London event we will reserve the right to give out more than 1 license per city if the licensee holders are two different individuals / organizations. However, if there is any risk of 2 events competing for attendees or venues (being very closely in date and/or in location) we will always stay in close communication with the you, the first licensee holder, to make sure there are no such competing circumstances arising, before we chose to approve more than 1 license per city. 
+The answer is: It depends. If you have the license to organize a Kids Hack Day event in, let's say London, and we are contacted by someone else who also wants to do a Kids Hack Day London event we will reserve the right to give out more than 1 license per city **AS LONG AS** we have your approval that there is no risk of this event ending up competing for your attendees or venue / sponsor(s) (being very closely placed in date and/or in location). 
+
+We will always stay in close communication with you to make sure this type of situation never arises. We will always check with you that there are no such competing circumstances arising and ask for your approval before we chose to approve any other people to organize a Kids Hack Day event in your city simultaneously. 
