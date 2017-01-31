@@ -1,1 +1,1 @@
-_____More info to come..._____
+_More info to come_
