@@ -25,7 +25,7 @@ Stockholm Hacker Club is a club run by a group of kids and parents at Stockholm 
 **My secret super power is:** I am the master of disguise. 
 
 
-**Wilma, 14**
+###Wilma
 
 
 
@@ -44,7 +44,7 @@ You can get new ideas here and build things here you wanted as a kid but you cou
 **I like:** Building things that never existed before!
 **My secret super power is:** Wecka wecka lambourgini, one of my latest inventions. Don't ask me what it is..
 
-**Anton**
+###Anton
 **Age:**10
 **What's this club to me?**
 "It's a lot of fun to get new ideas and fun to build new things."
@@ -52,11 +52,11 @@ You can get new ideas here and build things here you wanted as a kid but you cou
 **My secret super power is:** 
 "I can make even better barbeque sauce than Jonas!"
 
-**Måns**
+###Måns
 **Age:**14
 **What's this club to me?**
 It's a lot of fun to work with 3D printing and Quirkbots and push the limits to see what you can create.
 **I like:** Guy tod (Thai dish) and 3D printing 
 **My secret super power is:** "Hmm... maybe............... biology! 
 
-**Douglas**
+###Douglas
