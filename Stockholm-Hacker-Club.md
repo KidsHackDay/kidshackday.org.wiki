@@ -1,4 +1,4 @@
-Stockholm Hacker Club is a club run by a group of kids and parents at [Stockholm Makerspace](www.makerspace.se). Below is a short presentation of all the kids and what they like doing.
+Stockholm Hacker Club is a club run by a group of kids and parents at [Stockholm Makerspace](http://www.makerspace.se). Below is a short presentation of all the kids and what they like doing.
 
 ## What's Kids Hack Day in one word?
 Programming, Creativity, Laser cutting, Hot Chocolate, Quirkbot, 3D Printing, Nice!, Ideas, Fun, Making, People
