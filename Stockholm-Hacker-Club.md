@@ -28,7 +28,6 @@ I can take the longest naps ever. Sometimes they last for 5-6 hours...
 
 ###Sofia
 
-![](https://www.dropbox.com/s/4f8rno05y755bsk/2017-01-31%2017.32.25.jpg?dl=0)
 **Age:** 12
 
 **What's this club to me?**
