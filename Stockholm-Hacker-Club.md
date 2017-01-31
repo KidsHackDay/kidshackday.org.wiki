@@ -29,9 +29,20 @@ Stockholm Hacker Club is a club run by a group of kids and parents at Stockholm 
 
 
 
-**Jonas, 10**
+###Jonas
+**Age:**10
+**What's this club to me?**
+3D printing and building things and making projects.
+**I like:** Invent!
+**My secret super power is:** Making barbeque sauce!
 
-**Vilhelm, 11**
+
+###Vilhelm
+**Age:**10
+**What's this club to me?**
+You can get new ideas here and build things here you wanted as a kid but you couldn't buy.
+**I like:** Building things that never existed before!
+**My secret super power is:** Wecka wecka lambourgini, one of my latest inventions. Don't ask me what it is..
 
 **Anton**
 
