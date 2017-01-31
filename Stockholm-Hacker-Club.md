@@ -7,11 +7,13 @@ Programming, Creativity, Laser cutting, Hot Chocolate, Quirkbot, 3D Printing, Ni
 ###Sara
 **Age:** 15
 
-**What's this club to me?** 
+**What's this club to me?**  I don't know. I hate questions like this. Maybe......... it's....... FUN!!!
 
 **I like:** 
+Anime! And making videos.
 
 **My secret super power is:** 
+I can take the longest naps ever. Sometimes they last for 5-6 hours...
 
 ###Victor
 
