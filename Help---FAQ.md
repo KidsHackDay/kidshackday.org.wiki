@@ -22,7 +22,7 @@ Follow this link: [How to confirm your event](how-to-confirm-your-event)
 ##Q: 
 I would like to charge for my event because if I don't I'm afraid people won't show up. But in the License Agreement it says I'm not allowed to charge. Is there any way around this?
 ## A: 
-Other organizers have solved this by charging a symbolic fee for the event ($5-$10) and then reimbursed this money for those who actually showed up at the event. If you want to do this it's important you let us know before hand by emailing [carl@kidshackday.com](mailto:"carl@kidshackday.com")
+Other organizers have solved this by charging a symbolic fee for the event ($5-$10) and then reimbursed this money for those who actually showed up at the event. If you want to do this it's important you let us know before hand by emailing [carl@kidshackday.com](mailto:carl@kidshackday.com)
 
 
 
