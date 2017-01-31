@@ -1,3 +1,4 @@
+# Help! 
 If you are like "help, I don't know what I'm doing", please take a deep breath, watch a few videos from past [Kids Hack Day events](Events) (it's better than watching cat videos on YouTube) and read our guide on [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize). If you have a more specific question in mind please check out our FAQ below. If your question does not appear in the below FAQ please email [carl@kidshackday.com](mailto:carl@kidshackday.com) and he'll help you out! And if you are asking something that many other people are asking he'll also make sure to add it to the list below, along with an appropriate answer :)
 
 # FAQ 
