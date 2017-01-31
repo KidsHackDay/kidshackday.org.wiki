@@ -28,3 +28,6 @@ In process..
 * [Moscow 2014](https://www.youtube.com/watch?v=ZDuVzGBOv80)
 * [Sydney 2013](https://www.youtube.com/watch?v=rpzZ0Vjdh_o)
 * [Stockholm 2013](https://www.youtube.com/watch?v=5HS2aZylnq0)
+
+## Clubs (spinn-offs of KHD events that led to more regular activities)
+* [Stockholm Hacker Club (weekly meet-ups)](Stockholm Hacker Club)
