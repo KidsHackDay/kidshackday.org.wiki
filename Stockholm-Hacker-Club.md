@@ -10,7 +10,7 @@ Stockholm Hacker Club is a club run by a group of kids and parents at Stockholm 
 
 **Wilma**
 
-**Victor **
+**Victor**
 
 **Jonas**
 
