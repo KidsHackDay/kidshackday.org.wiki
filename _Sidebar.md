@@ -1,5 +1,5 @@
 * [Home](https://github.com/KidsHackDay/kidshackday.org/wiki)
 * [Events](Events)
 * [Archive](Archive)
-* [FAQ](FAQ)
+* [Help & FAQ](Help & FAQ)
 * [License Agreement](https://www.dropbox.com/s/e3auj0w07s595s7/KHD%20License%20Agreement.pdf?dl=0)
