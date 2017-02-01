@@ -6,4 +6,4 @@ Do you want to see which Kids Hack Day Events are being planned or check past ev
 
 Are you missing a page that was here but is not anymore? Go to [Archive](Archive)
 
-Do you need help? There is [Help](Help)
+Do you need help? There is [Help](Help & FAQ)
