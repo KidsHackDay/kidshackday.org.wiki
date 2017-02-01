@@ -1,9 +1,8 @@
 **TO CREAT YOUR OWN PAGE**
 
-Simply duplicate this page, name it KIDS HACK DAY [NAME OF YOUR CITY] and start adding your content.
+Simply duplicate this page, name it "Your City 2017" and change "Your City" by the actual name of your city followed by the year (or month if there were more than one events in your city that year) and start adding your content.
 
-_Also make sure you've watched this video before you start: https://www.youtube.com/watch?v=16P-ULdzJko_
-_We are right now working on a new website which will have a lot of more resources to guide you in planning for your event. For now we have [this dropbox folder which contains all the resources you need for branding and approaching sponsors.](https://www.dropbox.com/sh/63an0k121ic7s33/AAA77jTxVMWUFiEQQb8Wz1Vqa?dl=0) - It's a bit outdated but we're working on it!_
+_Also make sure you've read [what is Kids Hack Day](https://kidshackday.github.io/kidshackday.org/about) and [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize) before you start._
 
 _Good luck!_
 
