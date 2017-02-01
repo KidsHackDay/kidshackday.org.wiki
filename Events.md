@@ -2,7 +2,7 @@
 
 Here you will find a list of past events, in planning and confirmed events.
 
-If you have questions about how to create or edit your wiki page, check our [Help](Help) page.
+If you have questions about how to create or edit your wiki page, check our [Help & FAQ](Help & FAQ) page.
 
 ## Confirmed Events
 
