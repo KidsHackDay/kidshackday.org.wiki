@@ -1,8 +1,10 @@
 **TO CREAT YOUR OWN PAGE**
 
-Simply duplicate this page, name it "Your City 2017" and change "Your City" by the actual name of your city followed by the year (or month if there were more than one events in your city that year) and start adding your content.
+Simply copy the content of this page into a new page, name it "Your City 2017" and change "Your City" by the actual name of your city followed by the year (or month if there were more than one events in your city that year) and start adding your content.
 
-_Also make sure you've read [what is Kids Hack Day](https://kidshackday.github.io/kidshackday.org/about) and [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize) before you start._
+Also make sure you've read [what is Kids Hack Day](https://kidshackday.github.io/kidshackday.org/about) and [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize) before you start.
+
+If you are lost, check [How to create your own event page](how-to-create-your-event-page)
 
 _Good luck!_
 
