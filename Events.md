@@ -19,7 +19,8 @@ In process..
 ## Documented Past Events
 
 * [Stockholm 2016](https://www.youtube.com/watch?v=NAYQZ68pAg0)
-* [Shanghai 2015](https://www.youtube.com/watch?v=RNhScUmhbSU)
+* [Beijing 2016](https://www.youtube.com/watch?v=bqMwG0e4Le0)
+* [Shanghai 2015](https://www.youtube.com/watch?v=9cRNmkIlQo8&feature=youtu.be)
 * [Valencia 2015](https://www.youtube.com/watch?v=ATRFOMBw7pI)
 * [San José 2015](https://www.youtube.com/watch?v=PbZXCMnwzpY)
 * [Cairo 2015](https://www.youtube.com/watch?v=vJaCMEl6uAw)
