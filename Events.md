@@ -4,6 +4,8 @@ Here you will find a list of past events, in planning and confirmed events.
 
 If you have questions about how to create or edit your wiki page, check our [Help & FAQ](Help & FAQ) page.
 
+Otherwise copy the content from our [event page template](Event-page-template) to your brand new event page and start adding your information!
+
 ## Confirmed Events
 
 In process..
