@@ -1,4 +1,4 @@
-_**TO CREAT YOUR OWN PAGE**_
+**TO CREAT YOUR OWN PAGE**
 
 Simply duplicate this page, name it KIDS HACK DAY [NAME OF YOUR CITY] and start adding your content.
 
