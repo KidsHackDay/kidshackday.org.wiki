@@ -31,6 +31,7 @@ In process..
 * [Oslo 2014](https://www.youtube.com/watch?v=-7GPtR6gm1E)
 * [Amsterdam 2014](https://www.youtube.com/watch?v=ShnlZCAL_Vg)
 * [Moscow 2014](https://www.youtube.com/watch?v=ZDuVzGBOv80)
+* [New York 2014](https://blog.etsy.com/news/2014/kids-hack-day-at-etsy/)
 * [Sydney 2013](https://www.youtube.com/watch?v=rpzZ0Vjdh_o)
 * [Stockholm 2013](https://www.youtube.com/watch?v=5HS2aZylnq0)
 
