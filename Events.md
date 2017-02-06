@@ -32,6 +32,7 @@ In process..
 * [Amsterdam 2014](https://www.youtube.com/watch?v=ShnlZCAL_Vg)
 * [Moscow 2014](https://www.youtube.com/watch?v=ZDuVzGBOv80)
 * [New York 2014](https://blog.etsy.com/news/2014/kids-hack-day-at-etsy/)
+* [Vilnius 2014](https://www.instagram.com/explore/tags/khdvilnius/)
 * [Sydney 2013](https://www.youtube.com/watch?v=rpzZ0Vjdh_o)
 * [Tiznit 2013](https://www.facebook.com/KHDTiznit)
 * [Tarfaya 2013](https://www.facebook.com/KHDTarfaya/)
