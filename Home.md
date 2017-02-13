@@ -2,7 +2,7 @@
 
 This wiki is part of the process to organize your own Kids Hack Day. Check [what is Kids Hack Day](https://kidshackday.github.io/kidshackday.org/about) and [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize) if you need more information.
 
-Before getting started with planning your event please also have look at our [License Agreement](https://www.dropbox.com/s/e3auj0w07s595s7/KHD%20License%20Agreement.pdf?dl=0)
+Before getting started with planning your event please have look at our [License Agreement](https://www.dropbox.com/s/e3auj0w07s595s7/KHD%20License%20Agreement.pdf?dl=0)
 
 Do you want to see which Kids Hack Day Events are being planned or check past events Go to [Events](Events)
 
