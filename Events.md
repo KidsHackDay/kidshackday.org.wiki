@@ -15,7 +15,7 @@ In process..
 * [Stockholm 2017](Stockholm 2017)
 * [Gothenburg 2017](Gothenburg 2017)
 * [Dhaka 2017](Dhaka 2017)
-* [Singapore 2017](Singapore 2017)
+* [Singapore 2017](KHD Singapore)
 * [Hong Kong 2017](Hong Kong 2017)
 
 ## Documented Past Events
