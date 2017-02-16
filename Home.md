@@ -13,7 +13,7 @@ All branding resources, presentation templates etc can be found [here.](https://
 Do you want to see which Kids Hack Day Events are being planned or check past events? Go to [Events](Events)
 
 ## 4. Got it. Now how do I get my event up on the website?
-To add your event to our website you will need to create your own wiki page based on our event page template and let us know once it's ready.
+To add your event to our website you will need to create your own wiki page based on our [event page template](https://github.com/KidsHackDay/kidshackday.org/wiki/Event-page-template) and let us know once it's ready.
 
 Are you missing a page that was here but is not anymore? Go to [Archive](Archive)
 
