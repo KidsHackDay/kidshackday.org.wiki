@@ -3,3 +3,4 @@
 * [Archive](Archive)
 * [Help & FAQ](Help & FAQ)
 * [License Agreement](https://www.dropbox.com/s/e3auj0w07s595s7/KHD%20License%20Agreement.pdf?dl=0)
+* [Join organizer community](https://kids-hack-day.mightybell.com/)
