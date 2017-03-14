@@ -45,7 +45,7 @@ Oatly Beverage, Saltå Kvarn dried fruit and juice , Quirkbot, Hyper Island Venu
 * Pimp it- Pimp your robot before the race
 * Tournaments - Race tracks and time taking. TOP 10 chart
 
-**Tools and materials. **
+**Tools and materials**
 
 * Quirkbots 
 * Strawbees
