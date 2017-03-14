@@ -44,7 +44,9 @@ Oatly Beverage, Saltå Kvarn dried fruit and juice , Quirkbot, Hyper Island Venu
 * Motion - Combine motor movement with strawberries
 * Pimp it- Pimp your robot before the race
 * Tournaments - Race tracks and time taking. TOP 10 chart
+
 **Tools and materials. **
+
 * Quirkbots 
 * Strawbees
 * Computers (check with KHD 2016 how they did it)
