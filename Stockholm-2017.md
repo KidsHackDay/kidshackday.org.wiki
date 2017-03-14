@@ -24,7 +24,9 @@ billie.josephson@hyperisland.se
 Hyper Island, Stochkolm
 https://www.hyperisland.com/
 
+
 **SPONSORS** 
+
 Oatly Beverage, Saltå Kvarn dried fruit and juice , Quirkbot, Hyper Island Venue. 
 
 **INFO ABOUT THE GENERAL EVENT SET-UP**
