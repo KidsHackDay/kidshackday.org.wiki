@@ -12,10 +12,10 @@ Robbin Runsten 0707875467 robbin.runsten@hyperisland.se
 Robbin Runsten - Lead/Sponsors 
 robbin.runsten@hyperisland.se 
 
-Carl Johansson - Marketing
+Carl Johansson - Marketing PR
 carl.johansson@hyperisland.se 
 
-Johan Hallenberg - Head of Design
+Johan Hallenberg - Head of Design PR
 johan.hallenberg@hyperisland.se 
 
 Billie Josephson, Head of Volunteers 
