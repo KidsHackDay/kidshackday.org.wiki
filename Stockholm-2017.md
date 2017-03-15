@@ -39,7 +39,8 @@ Oatly Beverage, Saltå Kvarn dried fruit and juice , Quirkbot, Hyper Island Venu
 * Eventbrite
 
 **Planned activities. What activities are you planning to prepare for the attendees of the event?**
-* Robot Race, build your own robot for a race tournament 
+Robot Race, build your own robot for a race tournament 
+
 * Help/Intro - Pick up Quirkbot, get some instructions, safety info
 * Coding (Bring your own laptop) - Code the Quirkbots
 * Sound - Combine sounds with Quirkbot
