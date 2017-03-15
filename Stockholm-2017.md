@@ -20,7 +20,9 @@ johan.hallenberg@hyperisland.se
 Billie Josephson, Head of Volunteers 
 billie.josephson@hyperisland.se 
 
-**THE VENUE **
+
+**THE VENUE**
+
 Hyper Island, Stochkolm
 https://www.hyperisland.com/
 
