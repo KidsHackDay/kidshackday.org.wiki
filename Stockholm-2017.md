@@ -37,7 +37,8 @@ Oatly Beverage, Saltå Kvarn dried fruit and juice , Quirkbot, Hyper Island Venu
 * Ideal 20 facilitators, right now 14 are confirmed (number of planned facilitators)
 * Duration 5 hours, 10-15 (9-16 for volunteers)
 * Drop-in with tech stations
-* Eventbrite
+* [Eventbrite](https://www.eventbrite.com/e/kids-hack-day-stockholm-tickets-32445113207)
+* [Facebook](https://www.facebook.com/events/240203446445054/)
 
 **Planned activities. What activities are you planning to prepare for the attendees of the event?**
 
