@@ -55,6 +55,6 @@ Robot Race, build your own robot for a race tournament
 * Quirkbots 
 * Strawbees
 * Computers (check with KHD 2016 how they did it)
-* Sensors (to Quirkbots)
+* Backpacks and motors (to Quirkbots)
 * Cardboxes 
 * Paint
