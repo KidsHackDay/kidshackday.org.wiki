@@ -1,7 +1,7 @@
 # Welcome to the kidshackday.org wiki!
 
 ## Background
-This wiki is part of the process to organize your own Kids Hack Day. Check [what is Kids Hack Day](https://kidshackday.github.io/kidshackday.org/about) and [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize) if you need more information. ATT: These links are to our new website that is currently under construction so please be forgiving with the lack of design. Estimated launch for the new website is end of March. The current public website can be found on [www.kidshackday.com](https://kidshackday.com)
+This wiki is part of the process to organize your own Kids Hack Day. Check [what is Kids Hack Day](https://kidshackday.github.io/kidshackday.org/about) and [how to organize your own Kids Hack Day](https://kidshackday.github.io/kidshackday.org/organize) if you need more information. ATT: These links are to our new website that is currently under construction so please be forgiving with the lack of design. Estimated launch for the new website is 8th of April. The current public website can be found on [www.kidshackday.com](https://kidshackday.com)
 
 ## Make sure you understand and accept the terms for using the KHD brand.
 Before getting started with planning your event please have look at our 1-page [License Agreement.](https://www.dropbox.com/s/e3auj0w07s595s7/KHD%20License%20Agreement.pdf?dl=0)
