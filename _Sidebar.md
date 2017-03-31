@@ -2,6 +2,6 @@
 * [Events](Events)
 * [Archive](Archive)
 * [Help & FAQ](Help)
-* [License Agreement](https://www.dropbox.com/s/e3auj0w07s595s7/KHD%20License%20Agreement.pdf?dl=0)
+* [License Agreement](https://www.dropbox.com/s/545ejyco0zznfac/KHD%20License%20Agreement.pdf?dl=0)
 * [Organizer Community](https://kids-hack-day.mightybell.com/)
 * [Partner resources](Partner-resources)
