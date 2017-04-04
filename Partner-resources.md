@@ -12,7 +12,7 @@ The world leading digital business & design school, Hyper Island, designs learni
 Hyper Island has also selected a 3 simple activities recommended for KHD Organizers to do during their KHD events. These can be found listed below.
 
 ### Line-up
-(http://toolbox.hyperisland.com/line-up)[https://github.com/KidsHackDay/kidshackday.org/blob/master/assets/line-up.png]
+[http://toolbox.hyperisland.com/line-up][https://github.com/KidsHackDay/kidshackday.org/blob/master/assets/line-up.png]
 ### Portrait gallery
 [[https://github.com/KidsHackDay/kidshackday.org/blob/master/assets/portrait%20gallery.png]]
 ### Question mingle
