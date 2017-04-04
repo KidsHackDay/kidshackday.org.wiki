@@ -13,9 +13,9 @@ Hyper Island has also selected a 3 simple activities recommended for KHD Organiz
 
 ### [Line-up](http://toolbox.hyperisland.com/line-up)
 [[https://github.com/KidsHackDay/kidshackday.org/blob/master/assets/line-up.png]]
-### Portrait gallery
+### [Portrait gallery](http://toolbox.hyperisland.com/portrait-gallery)
 [[https://github.com/KidsHackDay/kidshackday.org/blob/master/assets/portrait%20gallery.png]]
-### Question mingle
+### [3 Question mingle](http://toolbox.hyperisland.com/3-question-mingle)
 [[https://github.com/KidsHackDay/kidshackday.org/blob/master/assets/3%20question%20mingle.png]]
 
  
