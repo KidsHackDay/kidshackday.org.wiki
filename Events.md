@@ -12,7 +12,6 @@ Otherwise copy the content from our [event page template](Event-page-template) t
 
 ## Events Being Planned
 
-* [Gothenburg 2017](Gothenburg-2017)
 * [Dhaka 2017](Dhaka-2017)
 * [Singapore 2017](KHD-Singapore)
 * [Hong Kong 2017](Hong-Kong-2017)
