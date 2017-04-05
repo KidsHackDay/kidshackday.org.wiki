@@ -30,10 +30,10 @@ https://www.hyperisland.com/
 
 **SPONSORS** 
 
-Oatly Beverage, Saltå Kvarn dried fruit and juice , Quirkbot, Hyper Island Venue. 
+Oatly, Saltå Kvarn, Quirkbot, Hyper Island, Tekniska museet, Exakta. 
 
 **INFO ABOUT THE GENERAL EVENT SET-UP**
-* 300 (number of planned attendees)
+* 200 (number of planned attendees)
 * Ideal 20 facilitators, right now 14 are confirmed (number of planned facilitators)
 * Duration 5 hours, 10-15 (9-16 for volunteers)
 * Drop-in with tech stations
@@ -44,18 +44,21 @@ Oatly Beverage, Saltå Kvarn dried fruit and juice , Quirkbot, Hyper Island Venu
 
 Robot Race, build your own robot for a race tournament 
 
-* Help/Intro - Pick up Quirkbot, get some instructions, safety info
-* Coding (Bring your own laptop) - Code the Quirkbots
-* Sound - Combine sounds with Quirkbot
-* Motion - Combine motor movement with strawberries
-* Pimp it- Pimp your robot before the race
+* Help/Intro - Welcoming station, gift from tekniska, info and saftey instruction. 
+* Quirkbot bank - Pick up your quirkbot and charge it. 
+* Motion/help - Combine motor movement 
+* Pimp it - Pimp your robot before the race, strawbees. 
+* Coding Test lab - Code the Quirkbots, explore what is possible.
+* Photo - selfserving photo scene.
 * Tournaments - Race tracks and time taking. TOP 10 chart
+* Resolume - Control a 10 m Led stripe from a midi-device/quirkbot. 
+* Strawbee fun station. 
 
 **Tools and materials**
 
 * Quirkbots 
 * Strawbees
-* Computers (check with KHD 2016 how they did it)
+* Computers
 * Backpacks and motors (to Quirkbots)
 * Cardboxes 
-* Paint
+* Roller eyes, scicors, tape. 
