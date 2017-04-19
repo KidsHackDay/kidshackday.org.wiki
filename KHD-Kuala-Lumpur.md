@@ -1,7 +1,8 @@
-ADD EVENT DATE HERE
+# Date #
+* 9/6/2017 (Friday), 8:30am - 5:30pm
+* 8/12/2017 (Friday), 8:30am - 5:30pm
+* 18/12/2017 (Monday), 8:30am - 5:30pm
 
-Date
-Starting time
 ADD INFO ABOUT THE MAIN ORGANIZER HERE
 
 Who is the main organizer of this event? Is it an individual or an organization?
