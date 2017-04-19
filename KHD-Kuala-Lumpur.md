@@ -1,4 +1,4 @@
-**Dates**
+**DATES**
 * 9 June 2017 (Friday)
 * 8 December 2017 (Friday)
 * 18 December 2017 (Monday)
