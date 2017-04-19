@@ -1,8 +1,9 @@
 # Date #
-* 9/6/2017 (Friday), 8:30am - 5:30pm
-* 8/12/2017 (Friday), 8:30am - 5:30pm
-* 18/12/2017 (Monday), 8:30am - 5:30pm
+* 9/6/2017 (Friday)
+* 8/12/2017 (Friday)
+* 18/12/2017 (Monday)
 
+MAIN ORGANIZER
 ADD INFO ABOUT THE MAIN ORGANIZER HERE
 
 Who is the main organizer of this event? Is it an individual or an organization?
