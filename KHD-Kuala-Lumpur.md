@@ -18,6 +18,7 @@ Kai Jen - Sponsor, KJYow@CrazyGeeks.tech
 Tsen Siew - Marketing, Jin@CrazyGeeks.tech
 
 **VENUE**
+
 TBD
 
 Name of venue
