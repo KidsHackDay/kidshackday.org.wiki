@@ -11,7 +11,11 @@ See Lim, +60169555401, SeeLim@CrazyGeeks.tech
 
 **TEAM**
 
-See 
+See Lim - Sponsor, SeeLim@CrazyGeeks.tech
+
+Kai Jen - Sponsor, KJYow@CrazyGeeks.tech
+
+Tsen Siew - Marketing, Jin@CrazyGeeks.tech
 
 Who is the main organizer of this event? Is it an individual or an organization?
 How do I reach the main organizer? Please add contact details.
