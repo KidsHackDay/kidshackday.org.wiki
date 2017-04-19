@@ -1,10 +1,17 @@
-# Date #
-* 9/6/2017 (Friday)
-* 8/12/2017 (Friday)
-* 18/12/2017 (Monday)
+**Dates**
+* 9 June 2017 (Friday)
+* 8 December 2017 (Friday)
+* 18 December 2017 (Monday)
 
-MAIN ORGANIZER
-ADD INFO ABOUT THE MAIN ORGANIZER HERE
+**MAIN ORGANIZER**
+
+Just Geeks Ltd.
+
+See Lim, +60169555401, SeeLim@CrazyGeeks.tech
+
+**TEAM**
+
+See 
 
 Who is the main organizer of this event? Is it an individual or an organization?
 How do I reach the main organizer? Please add contact details.
