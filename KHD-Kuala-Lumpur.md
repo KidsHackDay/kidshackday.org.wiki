@@ -17,13 +17,8 @@ Kai Jen - Sponsor, KJYow@CrazyGeeks.tech
 
 Tsen Siew - Marketing, Jin@CrazyGeeks.tech
 
-Who is the main organizer of this event? Is it an individual or an organization?
-How do I reach the main organizer? Please add contact details.
-ADD INFO ABOUT THE TEAM MEMBERS HERE
-
-Team roles
-Contact details (email & web links)
-ADD INFO ABOUT THE VENUE HERE
+**VENUE**
+TBD
 
 Name of venue
 Website links
