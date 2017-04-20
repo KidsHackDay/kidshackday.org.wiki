@@ -21,11 +21,10 @@ Tsen Siew - Marketing, Jin@CrazyGeeks.tech
 
 TBD
 
-Name of venue
-Website links
-ADD INFO ABOUT LOCAL SPONSORS HERE
+**SPONSORS**
 
-Are you using any local sponsors to fund your event? Please list them here
+Just Geeks Ltd.
+
 
 ADD INFO ABOUT THE GENERAL EVENT SET-UP HERE
 
