@@ -19,24 +19,30 @@ Sun. 9 Apr 2017
 10am - 3pm
 
 ADD INFO ABOUT THE MAIN ORGANIZER HERE
-My Art Buddy Pte Ltd
+
 Who is the main organizer of this event? Is it an individual or an organization?
 an organization
+
+My Art Buddy Pte Ltd
+
 How do I reach the main organizer? Please add contact details.
 Myartbuddy@gmail.com
+
 ADD INFO ABOUT THE TEAM MEMBERS HERE
 Marine & Elda
 
 Team roles
 Contact details (email & web links)myartbuddy@gmail.com
+
 ADD INFO ABOUT THE VENUE HERE
 
 Name of venue National library board
 Website links [http://www.nlb.gov.sg/](http://www.nlb.gov.sg/)
-ADD INFO ABOUT LOCAL SPONSORS HERE
 
+ADD INFO ABOUT LOCAL SPONSORS HERE
 Are you using any local sponsors to fund your event? Please list them here
 [https://learnnow.sg/about.html](https://learnnow.sg/about.html)
+
 ADD INFO ABOUT THE GENERAL EVENT SET-UP HERE
 
 Size of event (number of planned attendees)30 Pax
