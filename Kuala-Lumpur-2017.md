@@ -1,6 +1,6 @@
 **DATES**
 * 9 June 2017 (Friday)
-* 8 December 2017 (Friday)
+* 28 October 2017 (Saturdat)
 * 18 December 2017 (Monday)
 
 **MAIN ORGANIZER**
