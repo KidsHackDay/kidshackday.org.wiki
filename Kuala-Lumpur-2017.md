@@ -11,11 +11,9 @@ See Lim, +60169555401, SeeLim@CrazyGeeks.tech
 
 **TEAM**
 
-See Lim - Sponsor, SeeLim@CrazyGeeks.tech
-
-Kai Jen - Sponsor, KJYow@CrazyGeeks.tech
-
-Tsen Siew - Marketing, Jin@CrazyGeeks.tech
+* See Lim - Sponsor, SeeLim@CrazyGeeks.tech
+* Kai Jen - Sponsor, KJYow@CrazyGeeks.tech
+* Tsen Siew - Marketing, Jin@CrazyGeeks.tech
 
 **VENUE**
 
@@ -25,6 +23,10 @@ TBD
 
 Just Geeks Ltd.
 
+**INFO ABOUT THE GENERAL EVENT SET-UP**
+* There are only 20 seats available so first come first serve. 
+
+Come join us in this event here in Kuala Lumpur, Malaysia.
 
 ADD INFO ABOUT THE GENERAL EVENT SET-UP HERE
 
