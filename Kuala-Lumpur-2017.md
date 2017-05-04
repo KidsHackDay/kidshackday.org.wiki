@@ -1,6 +1,6 @@
 **DATES**
 * 9 June 2017 (Friday)
-* 28 October 2017 (Saturdat)
+* 28 October 2017 (Saturday)
 * 18 December 2017 (Monday)
 
 **MAIN ORGANIZER**
@@ -24,18 +24,27 @@ TBD
 Just Geeks Ltd.
 
 **INFO ABOUT THE GENERAL EVENT SET-UP**
-* There are only 20 seats available so first come first serve. 
+* Free moderated event/workshop, 8:30am - 5:30pm.
+* There are only limited 20 attendees. Please hurry.
+* Facilitators: 6 member team
+* Lunch & snacks provided. Please inform us if participant got special diet needs.
 
-Come join us in this event here in Kuala Lumpur, Malaysia.
+**Planned activities for the attendees**
+* Ice breakers
+* Coding 101 Lab
+* Make a game
+* 3D Pen Lab
+* Hologram Lab
+* Games - Binary, Song Writing,..etc.
+* Tournaments - Fastest & Tallest
 
-ADD INFO ABOUT THE GENERAL EVENT SET-UP HERE
+**Tools and materials**
+* Bring your own iPad/Android Tablet
+* 3D Pen
+* Newspapers
+* Tape
+* Transparent film
+* Scissors
 
-Size of event (number of planned attendees)
-Facilitators (number of planned facilitators)
-Duration. How long do you plan the event to be.
-Drop-in / free building or moderated workshops? Are you planning to have a big drop-in event or an event with moderated workshops? This normally affects what tools and materials are appropriate to use as well as the number of recommended facilitators per kid.
-I want to attend the event. How do I sign up?
-ADD A BIT OF INFO ABOUT THE EVENT PROGRAM
+**How do I sign up?**
 
-Planned activities. What activities are you planning to prepare for the attendees of the event?
-Tools and materials. What tools and materials are you planning to use for these activities? See: our page of in-kind sponsors for discounted prices!
