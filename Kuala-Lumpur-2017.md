@@ -1,5 +1,5 @@
 **DATES**
-* 9 June 2017 (Friday)
+* 24 June 2017 (Saturdary)
 * 28 October 2017 (Saturday)
 * 18 December 2017 (Monday)
 
