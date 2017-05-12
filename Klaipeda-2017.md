@@ -3,12 +3,12 @@
 June 8, 2017
 Starting at 6PM
 
-**MAIN ORGANIZER**
+**ORGANIZER**
 
 bit&Byte Creative Technology Academy based in Vilnius, Lithuania /
 e. simona@bitbyte.lt or hello@bitbyte.lt
 
-**TEAM MEMBERS**
+**TEAM**
 
 Monika Katkute-Gelzine, creative tech master and teacher / e. hello@bitbyte.lt
 
@@ -26,7 +26,7 @@ Creative Partner
 
 Klaipeda Coding School
 
-**GENERAL EVENT SET-UP**
+**EVENT SET-UP**
 
 Around 20 participants / 
 1-2 facilitators / 
@@ -34,7 +34,7 @@ Duration - 2 hours /
 Moderated workshops / 
 Registration - Eventbrite
 
-**EVENT PROGRAMME**
+**PLAN**
 
 **i.** Kids hack Day intro 
 **ii.** Creative warm-up 
