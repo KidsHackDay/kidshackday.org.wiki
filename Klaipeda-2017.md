@@ -18,11 +18,7 @@ Simona Zekaite, facilitator / e. simona@bitbyte.lt
 
 **VENUE**
 
-Creative incubator Cultural Factory in the old town of Klaipeda, the office of the tech company Creative Partner
-
-http://www.kulturosfabrikas.lt/en/
-
-http://www.cpartner.lt
+Creative incubator [Cultural Factory](http://www.kulturosfabrikas.lt/en/) in the old town of Klaipeda, the office of the tech company [Creative Partner](http://www.cpartner.lt)
 
 **LOCAL SPONSORS**
 
