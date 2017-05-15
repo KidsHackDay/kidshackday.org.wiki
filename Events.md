@@ -12,7 +12,7 @@ Otherwise copy the content from our [event page template](Event-page-template) t
 * [Klaipeda 2017](Klaipeda-2017)
 * [Kuala Lumpur 2017](Kuala-Lumpur-2017)
 * [Hyderabad 2017](Hyderabad-May-2017)
-* [Singapore 2017](KHD-Singapore)
+* [Singapore 2017](Singapore-2017)
 
 ## Events Being Planned
 
