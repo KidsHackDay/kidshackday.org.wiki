@@ -5,7 +5,7 @@
 
 **MAIN ORGANIZER**
 
-Just Geeks PLT.
+Just Geeks Plt.
 
 See Lim, +60169555401, SeeLim@CrazyGeeks.tech
 
@@ -21,7 +21,7 @@ TBD
 
 **SPONSORS**
 
-Just Geeks PLT.
+Just Geeks Plt.
 
 **INFO ABOUT THE GENERAL EVENT SET-UP**
 * Free moderated event/workshop, 8:30am - 5:30pm.
