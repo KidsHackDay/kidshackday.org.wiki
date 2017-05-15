@@ -21,7 +21,7 @@ Unit B-07-02, Menara Bata,<br />
 N0 8, PJU 8/8A Damansara Perdana, <br />
 47820 Petaling Jaya, Selangor
 
-Google Map: [https://goo.gl/maps/PoEJcZ1CjcQ2](https://goo.gl/maps/PoEJcZ1CjcQ2)			  
+Google Map: [https://goo.gl/maps/PoEJcZ1CjcQ2](https://goo.gl/maps/PoEJcZ1CjcQ2)	<br />		  
 Waze Map: [https://waze.to/lr/hw2860286d](https://waze.to/lr/hw2860286d)
 
 **SPONSORS**
@@ -32,7 +32,8 @@ Just Geeks Plt.
 * Free moderated event/workshop, 8:30am - 5:30pm.
 * There are only limited 20 attendees. Please hurry.
 * Facilitators: 6 member team
-* Lunch & snacks provided. Please inform us if participant got special diet needs.
+* Lunch & snacks provided. <br />
+Please inform us if participant got special diet needs.
 
 **Planned activities for the attendees**
 * Ice breakers
