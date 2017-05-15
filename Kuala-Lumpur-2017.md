@@ -16,8 +16,13 @@ See Lim, +60169555401, SeeLim@CrazyGeeks.tech
 * Tsen Siew - Marketing, Jin@CrazyGeeks.tech
 
 **VENUE**
+Unit B-07-02, Menara Bata,
+N0 8, PJU 8/8A Damansara Perdana,
+47820 Petaling Jaya,
+Selangor
 
-TBD
+Google Map: [https://goo.gl/maps/PoEJcZ1CjcQ2](https://goo.gl/maps/PoEJcZ1CjcQ2)			  
+Waze Map: [https://waze.to/lr/hw2860286d](https://waze.to/lr/hw2860286d)
 
 **SPONSORS**
 
