@@ -21,13 +21,14 @@ Unit B-07-02, Menara Bata,<br />
 N0 8, PJU 8/8A Damansara Perdana, <br />
 47820 Petaling Jaya, Selangor
 
-Google Map: [https://goo.gl/maps/PoEJcZ1CjcQ2](https://goo.gl/maps/PoEJcZ1CjcQ2)	<br />		  
+Google Map: [https://goo.gl/maps/PoEJcZ1CjcQ2](https://goo.gl/maps/PoEJcZ1CjcQ2)		  
 Waze Map: [https://waze.to/lr/hw2860286d](https://waze.to/lr/hw2860286d)
 
 **SPONSORS**
 
 Just Geeks Plt.
 
+We are looking for sponsor.  <br />
 If you want to sponsor/contribute in anyway. <br />
 Please contact us.
 
