@@ -9,6 +9,8 @@ Otherwise copy the content from our [event page template](Event-page-template) t
 ## Confirmed Events
 
 * [Stockholm 2017](Stockholm-2017)
+* [Klaipeda 2017](Klaipeda-2017)
+* [Kuala Lumpur 2017](Kuala-Lumpur-2017)
 
 ## Events Being Planned
 
