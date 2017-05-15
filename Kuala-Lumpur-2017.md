@@ -28,7 +28,7 @@ Waze Map: [https://waze.to/lr/hw2860286d](https://waze.to/lr/hw2860286d)
 
 Just Geeks Plt.
 
-_We are looking for sponsor.  <br />_
+_We are constantly looking for sponsor.  <br />_
 _If you want to sponsor/contribute in anyway. <br />_
 _Please contact us._
 
