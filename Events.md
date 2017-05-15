@@ -8,7 +8,6 @@ Otherwise copy the content from our [event page template](Event-page-template) t
 
 ## Confirmed Events
 
-* [Stockholm 2017](Stockholm-2017)
 * [Klaipeda 2017](Klaipeda-2017)
 * [Kuala Lumpur 2017](Kuala-Lumpur-2017)
 * [Hyderabad 2017](Hyderabad-May-2017)
@@ -21,6 +20,8 @@ Otherwise copy the content from our [event page template](Event-page-template) t
 
 ## Documented Past Events
 
+* [Bogotá 2017](Bogotá-2017)
+* [Stockholm 2017](Stockholm-2017)
 * [Stockholm 2016](https://www.youtube.com/watch?v=NAYQZ68pAg0)
 * [Beijing 2016](https://www.youtube.com/watch?v=bqMwG0e4Le0)
 * [Shanghai 2015](https://www.youtube.com/watch?v=9cRNmkIlQo8&feature=youtu.be)
