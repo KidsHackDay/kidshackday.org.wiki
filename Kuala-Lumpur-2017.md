@@ -28,9 +28,9 @@ Waze Map: [https://waze.to/lr/hw2860286d](https://waze.to/lr/hw2860286d)
 
 Just Geeks Plt.
 
-We are looking for sponsor.  <br />
-If you want to sponsor/contribute in anyway. <br />
-Please contact us.
+_We are looking for sponsor.  <br />_
+_If you want to sponsor/contribute in anyway. <br />_
+_Please contact us._
 
 **INFO ABOUT THE GENERAL EVENT SET-UP**
 * Free moderated event/workshop, 8:30am - 5:30pm.
