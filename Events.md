@@ -11,13 +11,13 @@ Otherwise copy the content from our [event page template](Event-page-template) t
 * [Stockholm 2017](Stockholm-2017)
 * [Klaipeda 2017](Klaipeda-2017)
 * [Kuala Lumpur 2017](Kuala-Lumpur-2017)
+* [Hyderabad 2017](Hyderabad-May-2017)
+* [Singapore 2017](KHD-Singapore)
 
 ## Events Being Planned
 
 * [Dhaka 2017](Dhaka-2017)
-* [Singapore 2017](KHD-Singapore)
 * [Hong Kong 2017](Hong-Kong-2017)
-* [Hyderabad 2017](Hyderabad-May-2017)
 
 ## Documented Past Events
 
