@@ -28,6 +28,9 @@ Waze Map: [https://waze.to/lr/hw2860286d](https://waze.to/lr/hw2860286d)
 
 Just Geeks Plt.
 
+If you want to sponsor/contribute in anyway. <br />
+Please contact us.
+
 **INFO ABOUT THE GENERAL EVENT SET-UP**
 * Free moderated event/workshop, 8:30am - 5:30pm.
 * There are only limited 20 attendees. Please hurry.
