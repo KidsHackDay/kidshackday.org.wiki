@@ -1,3 +1,6 @@
+Welcome to Kids Hack Day Hong Kong!
+The first and world record setter for longest Kids Hack Day on the globe! This event will be attended by at least 10,000 families in 7 days, making it the most prominent event of 2017. Please do come and support us! Let's get the Kids Hack! 
+
 **DATE(S) OF KIDS HACK DAY**
 
 1. 19th July 2017: 11AM - 8PM
