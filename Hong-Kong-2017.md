@@ -7,11 +7,11 @@
 1. 23rd July 2017: 11AM - 8PM
 1. 24th July 2017: 11AM - 8PM
 
-Please contact us at elt@classroom.com.hk_
+Please contact us at elt@classroom.com.hk
 
 **THE MAIN ORGANIZER**
 CLASSROOM - HONG KONG
-_Please contact us at elt@classroom.com.hk_
+_Please contact us at elt@classroom.com.hk
 
 **THE TEAM MEMBERS** 
 Waris & Lawrence
