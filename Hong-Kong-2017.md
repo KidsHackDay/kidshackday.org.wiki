@@ -1,13 +1,16 @@
 **THE MAIN ORGANIZER**
 CLASSROOM - HONG KONG
-Please contact us at elt@classroom.com.hk
+_Please contact us at elt@classroom.com.hk_
 
 **THE TEAM MEMBERS** 
 Waris & Lawrence
-Team roles: Kids Hack Days for Schools - HK Organiser
+
+* Team roles: 
+Kids Hack Days for Schools - HK Organiser
 Contact details: elt@classroom.com.hk
 
 **Name of venue: **
+
 Hong Kong Book Fair 2017, Hong Kong Convention and Exhibition Centre
 1 Harbour Road, Wan Chai, Hong Kong (Admission needed for HKBF2017)
 
