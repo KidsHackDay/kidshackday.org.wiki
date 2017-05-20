@@ -1,0 +1,28 @@
+**THE MAIN ORGANIZER**
+CLASSROOM - HONG KONG
+Please contact us at elt@classroom.com.hk
+
+**THE TEAM MEMBERS** 
+Waris & Lawrence
+Team roles: Kids Hack Days for Schools - HK Organiser
+Contact details: elt@classroom.com.hk
+
+**Name of venue: **
+Hong Kong Book Fair 2017, Hong Kong Convention and Exhibition Centre
+1 Harbour Road, Wan Chai, Hong Kong (Admission needed for HKBF2017)
+
+**LOCAL SPONSORS HERE:** CLASSROOM, STRAWBEES, DASH & DOT, OSMO, SPHERO, MICRO:BIT 
+
+**ABOUT THE GENERAL EVENT SET-UP:**
+* Size of event (number of planned attendees): First Come First Served 35-40 Pax Per session 
+* Facilitators (number of planned facilitators): 18  
+* Duration: 10 hours per day (15 mins/session)
+* Drop-in / free building and semi moderated guides
+
+**Registration details:** http://www.classroomcentre.com.hk/kidshackday
+
+**ABOUT THE EVENT PROGRAM **
+Kids can get their hands busy in making quirky toys and learning about all sorts of new technology and trying all sorts of learning kits. From robotics to digital making and many more that combined with a big heaps of imagination, lots of fun and enough time, kids will be able to be innovators for the day.
+
+**GREAT TIME with:**
+Bloxels, Dash and Dot, Sphero, Strawbees, quirkbot, micro:bit, little bits, Osmo, and many more!
