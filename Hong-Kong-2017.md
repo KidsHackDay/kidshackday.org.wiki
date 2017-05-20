@@ -1,3 +1,14 @@
+**DATE(S) OF KIDS HACK DAY**
+
+19th July 2017: 11AM - 8PM
+20th July 2017: 11AM - 8PM
+21st July 2017: 11AM - 9PM
+22nd July 2017: 11AM - 9PM
+23rd July 2017: 11AM - 8PM
+24th July 2017: 11AM - 8PM
+
+Please contact us at elt@classroom.com.hk_
+
 **THE MAIN ORGANIZER**
 CLASSROOM - HONG KONG
 _Please contact us at elt@classroom.com.hk_
