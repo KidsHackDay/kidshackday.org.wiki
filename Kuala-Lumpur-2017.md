@@ -1,5 +1,5 @@
 **DATES**
-* 01 July 2017 (Saturdary)
+* 01 July 2017 (Saturday)
 * 28 October 2017 (Saturday)
 * 18 December 2017 (Monday)
 
@@ -58,4 +58,5 @@ Please inform us if participant got special diet needs.
 * Scissors
 
 **How do I sign up?**
-
+01 July 2017 (Saturday)
+https://www.eventbrite.com/e/kids-hack-day-kuala-lumpur-tickets-34588614477
