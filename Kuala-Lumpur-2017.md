@@ -5,7 +5,7 @@
 
 **MAIN ORGANIZER**
 
-Just Geeks Plt.
+JustGeeks PLT.
 
 See Lim, +60169555401, SeeLim@CrazyGeeks.tech
 
@@ -27,7 +27,7 @@ Waze Map: [https://waze.to/lr/hw281zv6tz](https://waze.to/lr/hw281zv6tz)
 
 **SPONSORS**
 
-Just Geeks Plt.
+JustGeeks PLT.
 
 _We are constantly looking for sponsor.  <br />_
 _If you can sponsor/contribute in anyway. <br />_
