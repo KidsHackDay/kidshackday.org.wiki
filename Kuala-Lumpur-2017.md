@@ -1,5 +1,5 @@
 **DATES**
-* 24 June 2017 (Saturdary)
+* 01 July 2017 (Saturdary)
 * 28 October 2017 (Saturday)
 * 18 December 2017 (Monday)
 
@@ -17,12 +17,13 @@ See Lim, +60169555401, SeeLim@CrazyGeeks.tech
 
 **VENUE**
 
-Unit B-07-02, Menara Bata,<br />
-N0 8, PJU 8/8A Damansara Perdana, <br />
-47820 Petaling Jaya, Selangor
+JustGeeks PLT.<br />
+C-1-7 Sunway Nexis<br />
+No. 1 Jalan PJU 5/1, Kota Damansara<br />
+Petaling Jaya, Selangor 47810<br />
 
-Google Map: [https://goo.gl/maps/PoEJcZ1CjcQ2](https://goo.gl/maps/PoEJcZ1CjcQ2)		  
-Waze Map: [https://waze.to/lr/hw2860286d](https://waze.to/lr/hw2860286d)
+Google Map: [https://goo.gl/pqTaKo](https://goo.gl/pqTaKo)		  
+Waze Map: [https://waze.to/lr/hw281zv6tz](https://waze.to/lr/hw281zv6tz)
 
 **SPONSORS**
 
